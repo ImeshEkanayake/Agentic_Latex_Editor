@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+out/
+dist/
+release/
+coverage/
+.vite/
+template-cache/
+user-templates/
+*.local
+*.log
+/.env
+/.env.*
+!/docs/

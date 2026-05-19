@@ -1,0 +1,42 @@
+{
+  "productId": "com.scholartex.desktop",
+  "productName": "ScholarTeX",
+  "artifactNamePattern": "ScholarTeX-${version}-${os}-${arch}-${channel}.${ext}",
+  "defaultChannel": "beta",
+  "channels": [
+    {
+      "name": "stable",
+      "description": "Public releases for normal users after signed installer verification.",
+      "prerelease": false
+    },
+    {
+      "name": "beta",
+      "description": "Signed tester releases for early external validation.",
+      "prerelease": true
+    },
+    {
+      "name": "local",
+      "description": "Unsigned local package-directory builds for development and QA.",
+      "prerelease": true
+    }
+  ],
+  "mac": {
+    "entitlements": "build/entitlements.mac.plist",
+    "notarizationRequiredForPublicRelease": true,
+    "signingEnvironment": {
+      "certificate": ["CSC_LINK", "CSC_NAME"],
+      "certificatePassword": ["CSC_KEY_PASSWORD"],
+      "notarizationAccount": ["APPLE_ID", "APPLE_APP_SPECIFIC_PASSWORD", "APPLE_TEAM_ID"],
+      "notarizationApiKey": ["APPLE_API_KEY", "APPLE_API_KEY_ID", "APPLE_API_ISSUER"]
+    }
+  },
+  "minimumReleaseChecks": [
+    "pnpm verify",
+    "pnpm smoke",
+    "SCHOLARTEX_REAL_TEX_SMOKE=1 pnpm exec vitest run app/main/services/templateCompileSmoke.test.ts",
+    "pnpm cache:templates --dry-run",
+    "pnpm package:dir",
+    "pnpm release:audit",
+    "pnpm release:readiness"
+  ]
+}

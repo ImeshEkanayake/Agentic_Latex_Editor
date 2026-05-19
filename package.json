@@ -1,0 +1,107 @@
+{
+  "name": "local-first-ai-latex-editor",
+  "productName": "ScholarTeX",
+  "version": "0.1.0",
+  "description": "Local-first AI-assisted LaTeX editor with supervisor-style review.",
+  "private": true,
+  "author": "ScholarTeX Contributors",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "pnpm typecheck && electron-vite build",
+    "cache:templates": "node scripts/cacheOfficialTemplates.mjs",
+    "dist": "pnpm release:assets && pnpm build && electron-builder && pnpm release:audit && pnpm release:readiness",
+    "dist:signed": "pnpm release:readiness:signed && pnpm release:assets && pnpm build && node scripts/signedDist.mjs && pnpm release:audit && pnpm release:readiness:signed",
+    "lint": "eslint . --max-warnings=0",
+    "package:dir": "pnpm release:assets && pnpm build && electron-builder --dir && pnpm release:audit && pnpm release:readiness",
+    "release:assets": "node scripts/generateReleaseAssets.mjs",
+    "release:audit": "node scripts/releaseAudit.mjs",
+    "release:readiness": "node scripts/releaseReadiness.mjs",
+    "release:readiness:signed": "node scripts/releaseReadiness.mjs --require-signing",
+    "smoke": "vitest run tests/smoke/app-smoke.test.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "verify": "pnpm typecheck && pnpm lint && pnpm test && pnpm build"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "fflate": "^0.8.3",
+    "lucide-react": "^0.468.0",
+    "monaco-editor": "^0.52.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^39.2.4",
+    "electron-builder": "^26.8.1",
+    "electron-vite": "^4.0.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "jsdom": "^27.2.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.4",
+    "vitest": "^4.0.13"
+  },
+  "build": {
+    "appId": "com.scholartex.desktop",
+    "productName": "ScholarTeX",
+    "asar": true,
+    "artifactName": "ScholarTeX-${version}-${os}-${arch}-${channel}.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "out/main/index.js"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
+      "gatekeeperAssess": false,
+      "hardenedRuntime": true,
+      "icon": "build/icon.icns",
+      "identity": null,
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    },
+    "dmg": {
+      "sign": false
+    },
+    "linux": {
+      "category": "Office",
+      "icon": "build/icons/512x512.png",
+      "target": [
+        "AppImage",
+        "deb"
+      ]
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "zip"
+      ]
+    }
+  },
+  "packageManager": "pnpm@10.33.0"
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "cvpr-2026-author-kit",
+    "name": "CVPR 2026 Submission Template",
+    "publisher": "Computer Vision Foundation / IEEE Computer Society",
+    "officialPageUrl": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines",
+    "downloadUrl": "https://github.com/cvpr-org/author-kit/archive/refs/heads/main.zip",
+    "packageFormat": "zip",
+    "versionLabel": "CVPR 2026 author kit",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source package",
+    "redistribution": "unknown",
+    "notes": "CVPR 2026 author guidelines link directly to the GitHub submission template.",
+    "priority": 120,
+    "match": {
+      "acronymExact": ["CVPR"],
+      "titleIncludes": ["Computer Vision and Pattern Recognition"],
+      "venueIds": ["604"]
+    }
+  },
+  {
+    "id": "icml-2026-styles",
+    "name": "ICML 2026 Style Files",
+    "publisher": "International Conference on Machine Learning",
+    "officialPageUrl": "https://icml.cc/",
+    "downloadUrl": "https://media.icml.cc/Conferences/ICML2026/Styles/icml2026.zip",
+    "packageFormat": "zip",
+    "versionLabel": "ICML 2026",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source package",
+    "redistribution": "unknown",
+    "notes": "ICML 2026 example paper states LaTeX templates are available from the conference website.",
+    "priority": 120,
+    "match": {
+      "acronymExact": ["ICML"],
+      "titleIncludes": ["International Conference on Machine Learning"],
+      "venueIds": ["1121"]
+    }
+  },
+  {
+    "id": "iclr-2026-master-template",
+    "name": "ICLR 2026 Master Template",
+    "publisher": "International Conference on Learning Representations",
+    "officialPageUrl": "https://github.com/ICLR/Master-Template",
+    "downloadUrl": "https://raw.githubusercontent.com/ICLR/Master-Template/master/iclr2026.zip",
+    "packageFormat": "zip",
+    "versionLabel": "ICLR 2026",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source repository",
+    "redistribution": "unknown",
+    "notes": "The ICLR Master-Template repository contains the current iclr2026.zip package.",
+    "priority": 120,
+    "match": {
+      "acronymExact": ["ICLR"],
+      "titleIncludes": ["International Conference on Learning Representations"]
+    }
+  },
+  {
+    "id": "ijcai-ecai-2026-author-kit",
+    "name": "IJCAI-ECAI 2026 Formatting Guidelines",
+    "publisher": "International Joint Conferences on Artificial Intelligence",
+    "officialPageUrl": "https://www.ijcai.org/authors_kit",
+    "downloadUrl": "https://www.ijcai.org/sites/default/files/Guidelines/FormattingGuidelines-IJCAI-ECAI-26.zip",
+    "packageFormat": "zip",
+    "versionLabel": "IJCAI-ECAI 2026",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source package",
+    "redistribution": "unknown",
+    "notes": "The IJCAI authors kit page links the 2026 formatting guidelines archive.",
+    "priority": 120,
+    "match": {
+      "acronymExact": ["IJCAI"],
+      "titleIncludes": ["International Joint Conference on Artificial Intelligence"],
+      "venueIds": ["1313"]
+    }
+  },
+  {
+    "id": "acl-style-files",
+    "name": "ACL Style Files",
+    "publisher": "Association for Computational Linguistics",
+    "officialPageUrl": "https://github.com/acl-org/acl-style-files",
+    "downloadUrl": "https://github.com/acl-org/acl-style-files/archive/refs/heads/master.zip",
+    "packageFormat": "repository_zip",
+    "versionLabel": "Current master branch",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source repository",
+    "redistribution": "unknown",
+    "notes": "The official ACL repository provides LaTeX style files as repository contents and as a zip archive.",
+    "priority": 115,
+    "match": {
+      "acronymExact": ["ACL", "EACL", "NAACL", "EMNLP", "COLING"],
+      "titleRegexes": ["Association for Computational Linguistics", "Computational Linguistics", "Empirical Methods in Natural Language Processing"]
+    }
+  },
+  {
+    "id": "aaai-2026-overleaf-official",
+    "name": "AAAI 2026 Press Formatting Instructions",
+    "publisher": "Association for the Advancement of Artificial Intelligence",
+    "officialPageUrl": "https://aaai.org/authorkit26/",
+    "packageFormat": "webpage",
+    "versionLabel": "AAAI 2026",
+    "retrievedAt": "2026-05-18",
+    "status": "needs_review",
+    "licenseLabel": "Creative Commons CC BY 4.0 on Overleaf listing",
+    "redistribution": "unknown",
+    "notes": "The official Overleaf listing cites aaai.org/authorkit26 as the source, but a stable direct ZIP URL was not discoverable from the public page.",
+    "priority": 110,
+    "match": {
+      "acronymExact": ["AAAI", "HCOMP", "AIES"],
+      "titleRegexes": ["AAAI", "Association for the Advancement of Artificial Intelligence"]
+    }
+  },
+  {
+    "id": "acm-acmart-ctan",
+    "name": "ACM acmart Primary Article Template",
+    "publisher": "Association for Computing Machinery",
+    "officialPageUrl": "https://authors.acm.org/proceedings/production-information/preparing-your-article-with-latex",
+    "downloadUrl": "https://mirrors.ctan.org/macros/latex/contrib/acmart.zip",
+    "packageFormat": "zip",
+    "versionLabel": "acmart 2.16, 2025-08-28",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "LaTeX Project Public License",
+    "redistribution": "allowed",
+    "notes": "ACM identifies acmart 2.16 as the current class; CTAN provides the redistributable package archive.",
+    "priority": 80,
+    "match": {
+      "acronymPrefixes": ["ACM"],
+      "titleIncludes": ["ACM", "SIGGRAPH", "SIGIR", "SIGMOD", "SIGPLAN", "SIGOPS", "SIGCHI", "SIGACCESS", "SIGMOBILE"]
+    }
+  },
+  {
+    "id": "ieee-ieeetran-ctan",
+    "name": "IEEEtran LaTeX Class",
+    "publisher": "IEEE",
+    "officialPageUrl": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/tools-for-ieee-authors/ieee-article-templates/",
+    "downloadUrl": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran.zip",
+    "packageFormat": "zip",
+    "versionLabel": "IEEEtran 1.8b",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "LaTeX Project Public License 1.3",
+    "redistribution": "allowed",
+    "notes": "IEEE Author Center points authors to the IEEE Template Selector; CTAN provides the redistributable IEEEtran package.",
+    "priority": 70,
+    "match": {
+      "acronymPrefixes": ["IEEE"],
+      "titleIncludes": ["IEEE"]
+    }
+  },
+  {
+    "id": "springer-lncs-proceedings",
+    "name": "Springer LNCS LaTeX2e Proceedings Templates",
+    "publisher": "Springer Nature",
+    "officialPageUrl": "https://www.springer.com/br/computer-science/lncs/conference-proceedings-guidelines",
+    "downloadUrl": "https://resource-cms.springernature.com/springer-cms/rest/v1/content/19238648/data/v8",
+    "packageFormat": "zip",
+    "versionLabel": "Springer LNCS proceedings templates",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source package",
+    "redistribution": "unknown",
+    "notes": "Springer Computer Science proceedings guidelines link the LaTeX2e proceedings templates download.",
+    "priority": 65,
+    "match": {
+      "titleRegexes": ["Lecture Notes in Computer Science", "\\bLNCS\\b", "Springer"]
+    }
+  },
+  {
+    "id": "springer-nature-journal-2024",
+    "name": "Springer Nature Journal Article Template",
+    "publisher": "Springer Nature",
+    "officialPageUrl": "https://www.springernature.com/gp/authors/campaigns/latex-author-support",
+    "downloadUrl": "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/18782940/data/v12",
+    "packageFormat": "zip",
+    "versionLabel": "December 2024 version",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source package",
+    "redistribution": "unknown",
+    "notes": "Springer Nature recommends this authoring template for Springer, Nature Portfolio, and BMC journal submissions.",
+    "priority": 55,
+    "match": {
+      "titleIncludes": ["Springer Nature", "Nature Portfolio", "BMC", "Springer"]
+    }
+  },
+  {
+    "id": "elsevier-elsarticle-ctan",
+    "name": "Elsevier elsarticle Journal Template",
+    "publisher": "Elsevier",
+    "officialPageUrl": "https://www.elsevier.com/en-gb/researcher/author/policies-and-guidelines/latex-instructions",
+    "downloadUrl": "https://mirrors.ctan.org/macros/latex/contrib/elsarticle.zip",
+    "packageFormat": "zip",
+    "versionLabel": "Current CTAN elsarticle package",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "LaTeX Project Public License",
+    "redistribution": "allowed",
+    "notes": "Elsevier's LaTeX instructions describe the elsarticle package; CTAN provides the redistributable package archive.",
+    "priority": 55,
+    "match": {
+      "titleIncludes": ["Elsevier"]
+    }
+  },
+  {
+    "id": "elsevier-cas-ctan",
+    "name": "Elsevier CAS Templates",
+    "publisher": "Elsevier",
+    "officialPageUrl": "https://www.elsevier.com/en-gb/researcher/author/policies-and-guidelines/latex-instructions",
+    "downloadUrl": "https://mirrors.ctan.org/macros/latex/contrib/els-cas-templates.zip",
+    "packageFormat": "zip",
+    "versionLabel": "Current CTAN els-cas-templates package",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "LaTeX Project Public License",
+    "redistribution": "allowed",
+    "notes": "Elsevier provides CAS single-column and double-column templates for Complex Article Service workflows.",
+    "priority": 50,
+    "match": {
+      "titleIncludes": ["Elsevier", "Complex Article Service"]
+    }
+  },
+  {
+    "id": "usenix-paper-templates",
+    "name": "USENIX Conference Paper Templates",
+    "publisher": "USENIX Association",
+    "officialPageUrl": "https://www.usenix.org/conferences/author-resources/paper-templates",
+    "packageFormat": "webpage",
+    "versionLabel": "Current USENIX author resources page",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "See source page",
+    "redistribution": "unknown",
+    "notes": "USENIX exposes separate LaTeX template and style-file links rather than a single zip package.",
+    "priority": 85,
+    "match": {
+      "acronymPrefixes": ["USENIX"],
+      "titleIncludes": ["USENIX"]
+    }
+  },
+  {
+    "id": "lipics-v2021",
+    "name": "LIPIcs v2021 Template",
+    "publisher": "Schloss Dagstuhl",
+    "officialPageUrl": "https://www.dagstuhl.de/en/publishing/series/details/lipics#author",
+    "downloadUrl": "https://github.com/dagstuhl-publishing/styles/archive/refs/heads/master.zip",
+    "packageFormat": "repository_zip",
+    "versionLabel": "lipics-v2021",
+    "retrievedAt": "2026-05-18",
+    "status": "verified",
+    "licenseLabel": "LaTeX Project Public License 1.3c",
+    "redistribution": "allowed",
+    "notes": "Dagstuhl Publishing's LIPIcs v2021 style is the current template family for LIPIcs venues.",
+    "priority": 75,
+    "match": {
+      "titleIncludes": ["LIPIcs", "Dagstuhl", "Schloss Dagstuhl"]
+    }
+  }
+]
